@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tinah Music Company | Luwero</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #100e16;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #171321;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            color: #e8b94f;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #e8b94f;
+        }
+
+        .hero {
+            min-height: 520px;
+            display: flex;
+            align-items: center;
+            padding: 70px 8%;
+            background:
+            linear-gradient(90deg, rgba(10,8,15,.95),
+            rgba(10,8,15,.45)),
+            url("https://images.unsplash.com/photo-1598488035139-bdbb2231ce04")
+            center/cover;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            line-height: 1.1;
+            margin: 15px 0;
+        }
+
+        .gold {
+            color: #e8b94f;
+        }
+
+        .hero p {
+            color: #ddd;
+            margin: 20px 0;
+            font-size: 17px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            background: #e8b94f;
+            color: #171321;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        section {
+            padding: 70px 8%;
+        }
+
+        .heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .heading h2 {
+            font-size: 34px;
+            color: #e8b94f;
+        }
+
+        .heading p {
+            color: #bbb;
+        }
+
+        .about {
+            background: #191522;
+            text-align: center;
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .services {
+            background: #100e16;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns:
+            repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: #211b2c;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: .3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .service-card img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .service-card div {
+            padding: 20px;
+        }
+
+        .service-card h3 {
+            color: #e8b94f;
+            margin-bottom: 10px;
+        }
+
+        .partner {
+            background: #191522;
+            text-align: center;
+        }
+
+        .partner strong {
+            color: #e8b94f;
+        }
+
+        .booking {
+            background: #100e16;
+        }
+
+        .booking-form {
+            max-width: 600px;
+            margin: auto;
+            background: #211b2c;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            border: 1px solid #51465d;
+            border-radius: 5px;
+            background: #171321;
+            color: white;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 110px;
+            resize: vertical;
+        }
+
+        .booking-form button {
+            width: 100%;
+        }
+
+        .contact {
+            background: #191522;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 10px;
+        }
+
+        footer {
+            background: #09080d;
+            text-align: center;
+            padding: 25px;
+            color: #aaa;
+        }
+
+        @media(max-width: 650px) {
+            header {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero {
+                min-height: 430px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">TINAH MUSIC</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<div class="hero" id="home">
+    <div class="hero-content">
+        <p class="gold">WELCOME TO TINAH MUSIC COMPANY</p>
+
+        <h1>
+            YOUR TALENT.<br>
+            <span class="gold">OUR PASSION.</span>
+        </h1>
+
+        <p>
+            Discover your musical talent, develop your skills
+            and bring your creative ideas to life.
+            We are based in Luwero, Uganda.
+        </p>
+
+        <a href="#booking" class="btn">
+            BOOK A SERVICE
+        </a>
+    </div>
+</div>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+    <div class="about-content">
+        <div class="heading">
+            <h2>About Us</h2>
+            <p>Where creativity meets opportunity.</p>
+        </div>
+
+        <p>
+            TINAH MUSIC COMPANY is a music and creative
+            services company located in Luwero, Uganda.
+            We are dedicated to teaching, training and
+            developing musical and creative talents.
+        </p>
+
+        <p>
+            Working together with E.K RECORDS for music
+            recording, we support people interested in
+            music, production and costume designing.
+        </p>
+
+        <p>
+            The company is headed by
+            <strong class="gold">NALUBWA CHRISTINE</strong>.
+        </p>
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+
+    <div class="heading">
+        <h2>Our Services</h2>
+        <p>Explore what we offer.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81"
+                 alt="Music training">
+
+            <div>
+                <h3>Music Training</h3>
+                <p>
+                    Develop your musical skills and
+                    grow your confidence through training.
+                </p>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04"
+                 alt="Music recording studio">
+
+            <div>
+                <h3>Music Recording</h3>
+                <p>
+                    Access music recording services
+                    in collaboration with E.K RECORDS.
+                </p>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6"
+                 alt="Costume and creative design">
+
+            <div>
+                <h3>Costume Designing</h3>
+                <p>
+                    Explore creative costume designs
+                    for music and performances.
+                </p>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b"
+                 alt="Music production">
+
+            <div>
+                <h3>Music Production</h3>
+                <p>
+                    Turn your musical ideas into
+                    creative productions.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PARTNERSHIP SECTION -->
+<section class="partner">
+    <div class="heading">
+        <h2>Our Partnership</h2>
+    </div>
+
+    <h3>TINAH MUSIC COMPANY
+        <span class="gold">+</span> E.K RECORDS
+    </h3>
+
+    <p>
+        Working together to support music recording
+        and creative development in Luwero.
+    </p>
+</section>
+
+<!-- BOOKING SECTION -->
+<section class="booking" id="booking">
+
+    <div class="heading">
+        <h2>Book Our Services</h2>
+        <p>Tell us what service you need.</p>
+    </div>
+
+    <form class="booking-form" id="bookingForm">
+
+        <input type="text" id="name"
+               placeholder="Your full name" required>
+
+        <input type="tel" id="phone"
+               placeholder="Your phone number" required>
+
+        <select id="service" required>
+            <option value="">Choose a service</option>
+            <option>Music Training</option>
+            <option>Music Recording</option>
+            <option>Costume Designing</option>
+            <option>Music Production</option>
+        </select>
+
+        <textarea id="message"
+            placeholder="Tell us more about the service you need...">
+        </textarea>
+
+        <button type="submit" class="btn">
+            SEND BOOKING REQUEST
+        </button>
+
+    </form>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+
+    <div class="heading">
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you.</p>
+    </div>
+
+    <p><strong>Company:</strong> TINAH MUSIC COMPANY</p>
+
+    <p><strong>Director:</strong> Nalubwa Christine</p>
+
+    <p><strong>Location:</strong> Luwero, Uganda</p>
+
+    <p><strong>Recording Partner:</strong> E.K RECORDS</p>
+
+    <p>
+        <strong>Telephone:</strong>
+        <a href="tel:+256781493189" class="gold">
+            0781493189
+        </a>
+    </p>
+
+    <a class="btn"
+       href="https://wa.me/256781493189"
+       target="_blank">
+       CHAT WITH US ON WHATSAPP
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 TINAH MUSIC COMPANY</p>
+    <p>Music • Creativity • Talent • Excellence</p>
+    <p>Located in Luwero, Uganda</p>
+</footer>
+
+<script>
+    document.getElementById("bookingForm")
+    .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const name =
+            document.getElementById("name").value;
+
+        const phone =
+            document.getElementById("phone").value;
+
+        const service =
+            document.getElementById("service").value;
+
+        const message =
+            document.getElementById("message").value;
+
+        const bookingMessage =
+            "Hello TINAH MUSIC COMPANY!" +
+            "\nMy name: " + name +
+            "\nMy phone: " + phone +
+            "\nService needed: " + service +
+            "\nDetails: " + message;
+
+        const whatsappURL =
+            "https://wa.me/256781493189?text=" +
+            encodeURIComponent(bookingMessage);
+
+        window.open(whatsappURL, "_blank");
+    });
+</script>
+
+</body>
+</html>
+
+4. Run your website
+After pasting the code:
+
+Press CTRL + S to save.
+
+Find your index.html file.
+
+Right-click it.
+
+Select Open with Live Server if you have the Live Server extension installed.
+
+【初心者向け】Visual Studio Codeの使い方【図解あり】 | RalaCode
+
+If you don't have Live Server:
+
+Open the folder where you saved the project.
+
+Double-click index.html.
+
+Your website will open in Chrome.
+
+5. How the booking system works
+Multi-Service Booking Form for Webflow - Webflow
+
+When a customer visits the website:
+
+They enter their name.
+
+They enter their telephone number.
+
+They select a service.
+
+They describe what they need.
+
+They click SEND BOOKING REQUEST.
+
+WhatsApp opens with their booking information ready to send to TINAH MUSIC COMPANY.
+
+Important: The form currently sends booking requests through WhatsApp. It does not yet store bookings in a database.
+
+6. What we can improve next
+I recommend adding these professional features:
+
+A gallery showing previous costumes and music projects.
+
+A photo and profile section for Nalubwa Christine.
+
+A section showing E.K RECORDS.
+
+A customer testimonials section.
+
+A proper online booking management system.
+
+A professional company logo.
+
+7. Let's take this project seriously!
+I want us to build this website step by step so that you also learn HTML while creating something useful.
+
+One question: Have you already installed Visual Studio Code on your computer?
+
+Is VS Code already installed?
+
+
+Yes, it is installed.
+
+No, I haven't installed it.
+
+Yes, and I have pasted the code.
+Our goal is to give TINAH MUSIC COMPANY a website that looks like a real professional music business, not just a school HTML assignment. 🎶
+
+CAN you redo it at your best
+Absolutely. This time, let's give TINAH MUSIC COMPANY a premium website that looks like it belongs to an established music and entertainment brand.
+
+I'm upgrading the design, not just changing a few colours.
+
+TINAH MUSIC COMPANY — Premium website
+New upgraded design HTML + CSS + JavaScript
+
+The new website will feature:
+
+A cinematic music-studio homepage.
+
+Professional navigation and mobile-friendly design.
+
+Beautiful service cards with photographs.
+
+A company profile for Nalubwa Christine.
+
+An E.K RECORDS partnership section.
+
+A costume and music gallery.
+
+A customer booking form connected to WhatsApp.
+
+Contact information and a professional footer.
+
+SoundScripted - Turn Your Story Into Song
+
+Résidences d'artiste EP vocal 2025 : Boostez votre projet!
+
+Creative Connect & SPARK Awards 2026 | Ibadan, Nigeria
+
+1. Create the project
+In VS Code, create a folder named:
+
+TINAH-MUSIC-PREMIUM
+
+Inside it, create these three files:
+
+TINAH-MUSIC-PREMIUM
+
+index.html
+
+Website structure
+style.css
+
+Website design
+script.js
+
+Website functions
+2. File one — index.html
+Open index.html and paste this code.
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="TINAH MUSIC COMPANY in Luwero, Uganda. Music training, recording, production and costume designing.">
+
+    <title>TINAH MUSIC COMPANY | Music & Creativity</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="header">
+    <a href="#home" class="brand">
+        <span class="brand-icon">♫</span>
+        <span>TINAH <small>MUSIC COMPANY</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a href="#booking" class="nav-button">Book Now ↗</a>
+    </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+<main>
+
+<section class="hero" id="home">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="eyebrow">
+            LUWERO, UGANDA · MUSIC & CREATIVITY
+        </span>
+
+        <h1>
+            WHERE TALENT<br>
+            MEETS <span>OPPORTUNITY.</span>
+        </h1>
+
+        <p>
+            Discover your talent. Develop your creativity.
+            Make your musical dreams a reality with
+            TINAH MUSIC COMPANY.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#booking" class="button gold-button">
+                Book Our Services ↗
+            </a>
+
+            <a href="#services" class="button outline-button">
+                Explore Services
+            </a>
+        </div>
+
+        <div class="hero-note">
+            <span class="live-dot"></span>
+            MUSIC TRAINING · RECORDING · PRODUCTION
+        </div>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>CREATIVITY HAS NO LIMITS.</span>
+        <span>SCROLL TO DISCOVER ↓</span>
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+<section class="intro section-padding">
+
+    <div class="intro-label">WELCOME TO OUR WORLD</div>
+
+    <div class="intro-grid">
+
+        <h2>
+            More than music.<br>
+            <span>A creative journey.</span>
+        </h2>
+
+        <p>
+            TINAH MUSIC COMPANY is a creative music company
+            based in Luwero, Uganda. We support talent
+            development through music teaching, training,
+            recording, production and costume designing.
+
+            <br><br>
+
+            Together with E.K RECORDS, we create opportunities
+            for people to learn, express themselves and
+            develop their creative abilities.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+<section class="services section-padding" id="services">
+
+    <div class="section-heading">
+        <span class="eyebrow">WHAT WE DO</span>
+        <h2>Our Creative <span>Services</span></h2>
+        <p>Everything you need to develop and express your talent.</p>
+    </div>
+
+    <div class="service-grid">
+
+        <article class="service-card">
+            <div class="service-image">
+                <img
+                src="https://images.unsplash.com/photo-1516280440614-37939bbacd81"
+                alt="Singer developing vocal skills">
+                <span class="service-number">01</span>
+            </div>
+
+            <div class="service-info">
+                <h3>Music Training</h3>
+                <p>
+                    Learn, practise and develop your musical
+                    skills through creative training.
+                </p>
+                <a href="#booking" class="service-link"
+                   data-service="Music Training">
+                   Enquire about training ↗
+                </a>
+            </div>
+        </article>
+
+
+        <article class="service-card">
+            <div class="service-image">
+                <img
+                src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04"
+                alt="Professional recording studio">
+                <span class="service-number">02</span>
+            </div>
+
+            <div class="service-info">
+                <h3>Music Recording</h3>
+                <p>
+                    Bring your songs to life with recording
+                    services in partnership with E.K RECORDS.
+                </p>
+                <a href="#booking" class="service-link"
+                   data-service="Music Recording">
+                   Enquire about recording ↗
+                </a>
+            </div>
+        </article>
+
+
+        <article class="service-card">
+            <div class="service-image">
+                <img
+                src="https://images.unsplash.com/photo-1531058020387-3be344556be6"
+                alt="Creative performance and costume design">
+                <span class="service-number">03</span>
+            </div>
+
+            <div class="service-info">
+                <h3>Costume Designing</h3>
+                <p>
+                    Creative costume ideas and designs for
+                    performances and artistic expression.
+                </p>
+                <a href="#booking" class="service-link"
+                   data-service="Costume Designing">
+                   Enquire about costumes ↗
+                </a>
+            </div>
+        </article>
+
+
+        <article class="service-card">
+            <div class="service-image">
+                <img
+                src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b"
+                alt="Music production and sound equipment">
+                <span class="service-number">04</span>
+            </div>
+
+            <div class="service-info">
+                <h3>Music Production</h3>
+                <p>
+                    Explore the creative process of turning
+                    musical ideas into finished productions.
+                </p>
+                <a href="#booking" class="service-link"
+                   data-service="Music Production">
+                   Enquire about production ↗
+                </a>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT COMPANY -->
+<section class="about section-padding" id="about">
+
+    <div class="about-image">
+        <img
+        src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b"
+        alt="Creative music performance">
+        <div class="image-caption">
+            <strong>CREATIVITY</strong>
+            <span>Starts with an opportunity.</span>
+        </div>
+    </div>
+
+    <div class="about-content">
+
+        <span class="eyebrow">OUR STORY</span>
+
+        <h2>
+            Building talent.<br>
+            <span>Inspiring creativity.</span>
+        </h2>
+
+        <p>
+            TINAH MUSIC COMPANY is dedicated to helping
+            people discover and develop their creative
+            abilities.
+
+            Our services bring together music education,
+            recording, music production and costume design.
+        </p>
+
+        <p>
+            Located in Luwero, Uganda, we work alongside
+            E.K RECORDS to support musical recording
+            and creative development.
+        </p>
+
+        <div class="director">
+            <div class="director-symbol">TC</div>
+            <div>
+                <strong>NALUBWA CHRISTINE</strong>
+                <span>Company Head / Director</span>
+            </div>
+        </div>
+
+        <a href="#contact" class="button gold-button">
+            Get In Touch ↗
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- PARTNERSHIP -->
+<section class="partnership section-padding">
+
+    <span class="eyebrow">CREATIVE COLLABORATION</span>
+
+    <h2>Stronger <span>Together.</span></h2>
+
+    <p>
+        Working together to support music recording
+        and creative opportunities in Luwero.
+    </p>
+
+    <div class="partner-box">
+
+        <div class="partner-name">
+            <strong>TINAH</strong>
+            <span>MUSIC COMPANY</span>
+        </div>
+
+        <div class="partner-plus">×</div>
+
+        <div class="partner-name ek">
+            <strong>E.K</strong>
+            <span>RECORDS</span>
+        </div>
+
+    </div>
+
+    <small>
+        TINAH MUSIC COMPANY works with E.K RECORDS
+        for music recording.
+    </small>
+
+</section>
+
+
+<!-- GALLERY -->
+<section class="gallery section-padding" id="gallery">
+
+    <div class="section-heading">
+        <span class="eyebrow">CREATIVITY IN ACTION</span>
+        <h2>Our Creative <span>World</span></h2>
+        <p>A glimpse into music, performance and design.</p>
+    </div>
+
+    <div class="gallery-grid">
+
+        <img
+        src="https://images.unsplash.com/photo-1516280440614-37939bbacd81"
+        alt="Music performance">
+
+        <img
+        src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04"
+        alt="Recording studio">
+
+        <img
+        src="https://images.unsplash.com/photo-1531058020387-3be344556be6"
+        alt="Creative performance">
+
+        <img
+        src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b"
+        alt="Music event">
+
+    </div>
+
+    <p class="gallery-note">
+        These are illustrative photographs. Replace them
+        with actual company projects and costume photographs
+        as they become available.
+    </p>
+
+</section>
+
+
+<!-- BOOKING -->
+<section class="booking section-padding" id="booking">
+
+    <div class="booking-intro">
+        <span class="eyebrow">LET'S WORK TOGETHER</span>
+
+        <h2>
+            Your next creative<br>
+            <span>step starts here.</span>
+        </h2>
+
+        <p>
+            Interested in training, recording, production
+            or costume designing?
+
+            Complete the form and send your enquiry
+            directly to our WhatsApp contact.
+        </p>
+
+        <div class="booking-contact">
+            <span>CALL OR WHATSAPP</span>
+            <strong>0781 493 189</strong>
+            <small>Luwero, Uganda</small>
+        </div>
+    </div>
+
+
+    <form class="booking-form" id="bookingForm">
+
+        <h3>Make An Enquiry</h3>
+        <p>Fill in your details below.</p>
+
+        <label for="customerName">Your full name</label>
+        <input
+            type="text"
+            id="customerName"
+            placeholder="Enter your name"
+            required>
+
+        <label for="customerPhone">Phone number</label>
+        <input
+            type="tel"
+            id="customerPhone"
+            placeholder="Enter your phone number"
+            required>
+
+        <label for="customerService">Service required</label>
+        <select id="customerService" required>
+            <option value="">Select a service</option>
+            <option>Music Training</option>
+            <option>Music Recording</option>
+            <option>Costume Designing</option>
+            <option>Music Production</option>
+        </select>
+
+        <label for="customerMessage">Additional details</label>
+        <textarea
+            id="customerMessage"
+            placeholder="Describe what you need..."></textarea>
+
+        <button type="submit" class="button gold-button">
+            SEND ENQUIRY ON WHATSAPP ↗
+        </button>
+
+        <small class="form-note">
+            Your WhatsApp application will open with
+            your enquiry ready to send.
+        </small>
+
+    </form>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact section-padding" id="contact">
+
+    <div class="section-heading">
+        <span class="eyebrow">WE ARE READY TO HEAR FROM YOU</span>
+        <h2>Let's <span>Connect.</span></h2>
+    </div>
+
+    <div class="contact-grid">
+
+        <div class="contact-item">
+            <span>LOCATION</span>
+            <strong>Luwero, Uganda</strong>
+        </div>
+
+        <div class="contact-item">
+            <span>COMPANY HEAD</span>
+            <strong>Nalubwa Christine</strong>
+        </div>
+
+        <div class="contact-item">
+            <span>TELEPHONE</span>
+            <strong>0781 493 189</strong>
+        </div>
+
+        <div class="contact-item">
+            <span>RECORDING PARTNER</span>
+            <strong>E.K RECORDS</strong>
+        </div>
+
+    </div>
+
+    <a href="tel:+256781493189" class="button gold-button">
+        CALL THE COMPANY
+    </a>
+
+    <a href="https://wa.me/256781493189"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="button outline-button">
+       WHATSAPP US
+    </a>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <a href="#home" class="brand footer-brand">
+        <span class="brand-icon">♫</span>
+        <span>TINAH <small>MUSIC COMPANY</small></span>
+    </a>
+
+    <p>
+        Music. Creativity. Talent. Opportunity.
+    </p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="copyright">
+        © <span id="year">2026</span> TINAH MUSIC COMPANY.
+        All Rights Reserved.
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
